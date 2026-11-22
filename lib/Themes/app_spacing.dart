@@ -13,4 +13,6 @@ class Spacing {
   static const h12 = SizedBox(height: 12);
 
     static const w8 = SizedBox(width: 8);
+    static const w6 = SizedBox(width: 6);
+    static const w10 = SizedBox(width: 10);
 }

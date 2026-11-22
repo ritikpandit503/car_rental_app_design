@@ -55,7 +55,7 @@ class _CustomTextFieldState extends State<AppTextField> {
             border: OutlineInputBorder(borderRadius: BorderRadius.circular(20)),
             enabledBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
-              borderSide: BorderSide(color: Colors.grey.shade300, width: 1),
+              borderSide: BorderSide(color: AppColor.iceSoft, width: 1),
             ),
             focusedBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
@@ -63,7 +63,7 @@ class _CustomTextFieldState extends State<AppTextField> {
             ),
             prefixIcon: Padding(
               padding: EdgeInsets.all(12),
-              child: SvgPicture.asset(widget.assetsIcon),
+              child: SvgPicture.asset(widget.assetsIcon,color: AppColor.deepBlue,),
             ),
             suffixIcon: widget.isPassword
                 ? IconButton(

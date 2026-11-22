@@ -1,7 +1,11 @@
+import 'package:car_rental_app_design/Resources/app_icons.dart';
 import 'package:car_rental_app_design/Themes/app_color.dart';
+import 'package:car_rental_app_design/Themes/app_font_weight.dart';
 import 'package:car_rental_app_design/Themes/app_padding.dart';
+import 'package:car_rental_app_design/Widgets/app_back_button.dart';
 import 'package:car_rental_app_design/Widgets/app_button.dart';
 import 'package:car_rental_app_design/Themes/app_spacing.dart';
+import 'package:car_rental_app_design/Widgets/app_text_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
@@ -22,32 +26,29 @@ class _VerifyOtpScreenState extends State<VerifyOtpScreen> {
           child: Center(
             child: Column(
               children: [
-                Text(
-                  "Verification",
-                  style: TextStyle(fontSize: 17, fontWeight: FontWeight.w600),
-                ),
-                Spacing.h24,
-                CircleAvatar(
-                  backgroundColor: Color(0XFFE6F0FF),
-                  radius: 68,
-                  child: CircleAvatar(
-                    radius: 48,
-                    backgroundColor: Color(0xFFE6F0FF),
-                    child: SvgPicture.asset(
-                      "assets/icons/phone.svg",
-                      width: 33,
-                      height: 33,
-                      color: Colors.blue,
+                Row(
+                  children: [
+                    AppBackButton(),
+
+                    SizedBox(width: 100),
+                    Text(
+                      "Verification",
+                      style: TextStyle(
+                        fontSize: 17,
+                        fontWeight: AppFontWeight.semiBold,
+                      ),
                     ),
-                  ),
+                  ],
                 ),
+                Spacing.h16,
+                SvgPicture.asset(AppIcons.heroIcon),
                 Spacing.h8,
                 Text(
                   "Check your phone",
                   style: TextStyle(
                     fontSize: 28,
-                    fontWeight: FontWeight.w700,
-                    color: Color(0XFF0B1B33),
+                    fontWeight: AppFontWeight.bold,
+                    color: AppColor.midnightInk,
                   ),
                 ),
                 Spacing.h8,
@@ -55,16 +56,58 @@ class _VerifyOtpScreenState extends State<VerifyOtpScreen> {
                   "We sent a 4-digit code to \n     +44 7700 900123",
                   style: TextStyle(
                     fontSize: 15,
-                    fontWeight: FontWeight.w400,
+                    fontWeight: AppFontWeight.regular,
                     color: AppColor.slate,
                   ),
                 ),
-                Spacer(),
+                Spacing.h14,
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                  children: [
+                    _otpRequired(),
+                    _otpRequired(),
+                    _otpRequired(),
+                    _otpRequired(),
+                  ],
+                ),
+                Spacing.h8,
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Text(
+                      "Didn't get it?",
+                      style: TextStyle(
+                        fontSize: 14,
+                        fontWeight: AppFontWeight.regular,
+                      ),
+                    ),
+                    AppTextButton(text: "Resend in 0:24"),
+                  ],
+                ),
+                Expanded(child: Container()),
                 AppButton(text: "Verify & Continue"),
               ],
             ),
           ),
         ),
+      ),
+    );
+  }
+
+  Widget _otpRequired() {
+    return Container(
+      height: 72,
+      width: 68,
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(18),
+        color: Color(0XFFFFFFFF),
+        border: Border.all(color: AppColor.iceSoft),
+      ),
+      child: TextField(
+        textAlign: TextAlign.center,
+        keyboardType: TextInputType.number,
+        decoration: InputDecoration(border: InputBorder.none),
+        style: TextStyle(fontWeight: AppFontWeight.bold, fontSize: 28),
       ),
     );
   }

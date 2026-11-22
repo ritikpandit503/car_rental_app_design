@@ -1,3 +1,4 @@
+import 'package:car_rental_app_design/Resources/app_icons.dart';
 import 'package:car_rental_app_design/Themes/app_color.dart';
 import 'package:car_rental_app_design/Themes/app_font_weight.dart';
 import 'package:car_rental_app_design/Themes/app_padding.dart';
@@ -23,7 +24,7 @@ class _LoginScreenState extends State<LoginScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      resizeToAvoidBottomInset: true,
+      resizeToAvoidBottomInset: false,
       body: SafeArea(
         child: Padding(
           padding: AppPadding.screenPadding,
@@ -32,17 +33,19 @@ class _LoginScreenState extends State<LoginScreen> {
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 _appLogo(),
+                // Spacing.h20,
                 _appHeader(),
                 Spacing.h8,
                 _appSubTitle(),
                 Spacing.h16,
                 _loginCard(),
-                 Spacing.h12,
+                Spacing.h12,
                 _orDivider(),
                 Spacing.h12,
-                 _filledButton(),
+                _filledButton(),
 
-                Spacer(),
+
+                Expanded(child: Container()),
                 _bottom(),
               ],
             ),
@@ -64,7 +67,7 @@ class _LoginScreenState extends State<LoginScreen> {
               labelText: "EMAIL ADDRESS",
               keyboardType: TextInputType.emailAddress,
               controller: userEmail,
-              assetsIcon: "assets/icons/mail.svg",
+              assetsIcon: AppIcons.mail,
               isPassword: false,
               hintText: "Kaushal@drivo.com",
             ),
@@ -73,16 +76,18 @@ class _LoginScreenState extends State<LoginScreen> {
               labelText: "PASSWORD",
               keyboardType: TextInputType.text,
               controller: userPassword,
-              assetsIcon: "assets/icons/lock.svg",
+              assetsIcon: AppIcons.lock,
               isPassword: true,
-              hintText: "Enter Password",
+              hintText: ".......",
             ),
             Spacing.h8,
             Row(
-              mainAxisAlignment: MainAxisAlignment.spaceAround,
+              // mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
                 Checkbox(
+                  activeColor: AppColor.deepBlue,
                   shape: RoundedRectangleBorder(
+                    side: BorderSide(width: 1, color: AppColor.iceSoft),
                     borderRadius: BorderRadius.circular(6),
                   ),
                   focusColor: AppColor.driveBlue,
@@ -93,7 +98,10 @@ class _LoginScreenState extends State<LoginScreen> {
                     });
                   },
                 ),
-                Text("Remember me"),
+                Text(
+                  "Remember me",
+                  style: TextStyle(fontWeight: AppFontWeight.medium),
+                ),
                 Spacer(),
                 AppTextButton(text: "Forgot Password?"),
               ],
@@ -105,104 +113,123 @@ class _LoginScreenState extends State<LoginScreen> {
       ),
     );
   }
+
   Widget _appLogo() {
-    return SvgPicture.asset("assets/images/drivo-mark.svg");
+    return SvgPicture.asset(AppIcons.appLogo);
   }
+
   Widget _appHeader() {
     return Text(
       "Welcome back",
       style: TextStyle(fontWeight: AppFontWeight.bold, fontSize: 30),
     );
   }
+
   Widget _appSubTitle() {
     return Text(
       "Log in to manage your booking and trips",
       style: TextStyle(fontWeight: AppFontWeight.regular, fontSize: 15),
     );
   }
-  Widget _orDivider(){
+
+  Widget _orDivider() {
     return Row(
       children: [
-       Expanded(child: Divider(),
-       ),
+        Expanded(child: Divider()),
         Padding(
-            padding: EdgeInsets.symmetric(horizontal: 10),
+          padding: EdgeInsets.symmetric(horizontal: 10),
 
-        child:Text("or continue with",style: TextStyle(
-          fontSize: 13,
-          fontWeight: AppFontWeight.regular,
-          color: AppColor.slate,
-        ),),
+          child: Text(
+            "Or continue with",
+            style: TextStyle(
+              fontSize: 13,
+              fontWeight: AppFontWeight.regular,
+              color: AppColor.slate,
+            ),
+          ),
         ),
 
-        Expanded(child: Divider(),
-        ),
-
+        Expanded(child: Divider()),
       ],
     );
   }
-  Widget _bottom(){
+
+  Widget _bottom() {
     return Row(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
         Text(
           "Don't have an account?",
-          style: TextStyle(
-            fontWeight: FontWeight.w400,
-            fontSize: 14,
-          ),
+          style: TextStyle(fontWeight: FontWeight.w400, fontSize: 14),
         ),
         AppTextButton(text: "Sign up"),
       ],
     );
   }
-  Widget _filledButton(){
-    return  Expanded(
-      child: Row(
-        children: [
-          FilledButton(
+
+  Widget _filledButton() {
+    return Row(
+      children: [
+        Expanded(
+          child: FilledButton(
             style: FilledButton.styleFrom(
-                backgroundColor: Colors.white,
-                foregroundColor: AppColor.midnightInk,
-                side: BorderSide(color: Colors.grey.shade300),
-                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
-                minimumSize: Size(175, 56)
-
+              backgroundColor: Color(0XFFFFFFFF),
+              foregroundColor: AppColor.midnightInk,
+              side: BorderSide(color: Colors.grey.shade300, width: 1),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(14),
+              ),
+              minimumSize: Size(175, 56),
             ),
-            onPressed: () {
-
-            }, child: Row(
-            children: [
-              SvgPicture.asset("assets/icons/globe.svg"),
-              Spacing.w8,
-              SvgPicture.asset("assets/images/Google.svg"),
-            ],
-          ),
-          ),
-          Spacing.w8,
-          Expanded(
-            child: FilledButton(
-                style: FilledButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: AppColor.midnightInk,
-                    side: BorderSide(color: Colors.grey.shade300),
-                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
-                    minimumSize: Size(175, 56)
-                ),
-                onPressed: () {
-
-                }, child: Row(
-
+            onPressed: () {},
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               mainAxisSize: MainAxisSize.min,
               children: [
-                SvgPicture.asset("assets/icons/apple.svg"),
+                SvgPicture.asset(AppIcons.globe, width: 18, height: 18),
                 Spacing.w8,
-                SvgPicture.asset("assets/images/Apple.svg")
+                Text(
+                  "Google",
+                  style: TextStyle(
+                    fontWeight: AppFontWeight.semiBold,
+                    color: AppColor.midnightInk,
+                  ),
+                ),
               ],
-            )),
+            ),
           ),
-        ],
-      ),
+        ),
+        Spacing.w8,
+        Expanded(
+          child: FilledButton(
+            style: FilledButton.styleFrom(
+              backgroundColor: Color(0XFFFFFFFF),
+              foregroundColor: AppColor.midnightInk,
+              side: BorderSide(color: Colors.grey.shade300, width: 1),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(14),
+              ),
+              minimumSize: Size(175, 56),
+            ),
+            onPressed: () {},
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                SvgPicture.asset(AppIcons.appleIcon, width: 18, height: 18),
+                Spacing.w8,
+                Text(
+                  "Apple",
+                  style: TextStyle(
+                    fontWeight: AppFontWeight.semiBold,
+                    fontSize: 16,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ],
     );
   }
 }
