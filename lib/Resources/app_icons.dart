@@ -68,4 +68,8 @@ class AppIcons {
   static const appLogo = r"assets/icons/drivo-mark.svg";
   static const heroIcon = r"assets/icons/hero-icon.svg";
   static const heroLock = r'assets/icons/hero-icon.svg';
+  static const faceFrame = r"assets/icons/face-frame.svg";
+  static const splashLogo = r"assets/icons/splash_logo.svg";
+  static const successTick = r"assets/icons/success_decorated.svg";
 }
+

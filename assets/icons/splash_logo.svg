@@ -1,0 +1,20 @@
+<svg width="180" height="161" viewBox="0 0 180 161" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_6009_2584)">
+<rect x="34.5" width="110.4" height="110.4" rx="32.2" fill="white"/>
+<path d="M107.142 67.6584H112.125C113.62 67.6584 114.617 66.6617 114.617 65.1667V57.6917C114.617 55.4492 112.873 53.4559 110.879 52.9575C106.394 51.7117 99.6667 50.2167 99.6667 50.2167C99.6667 50.2167 96.4275 46.7284 94.185 44.4859C92.9392 43.4892 91.4442 42.7417 89.7 42.7417H72.2583C70.7633 42.7417 69.5175 43.7384 68.77 44.9842L65.2817 52.21C64.9517 53.1724 64.7833 54.1827 64.7833 55.2V65.1667C64.7833 66.6617 65.78 67.6584 67.275 67.6584H72.2583" stroke-width="4.98333" stroke-linecap="round" stroke-linejoin="round" stroke="#1377FC"/>
+<path d="M82.225 67.6584C82.225 70.4106 79.9939 72.6417 77.2417 72.6417C74.4895 72.6417 72.2583 70.4106 72.2583 67.6584C72.2583 64.9062 74.4895 62.675 77.2417 62.675C79.9939 62.675 82.225 64.9062 82.225 67.6584Z" stroke-width="4.98333" stroke-linecap="round" stroke-linejoin="round" stroke="#1377FC"/>
+<path d="M82.225 67.6583H97.175" stroke-width="4.98333" stroke-linecap="round" stroke-linejoin="round" stroke="#1377FC"/>
+<path d="M107.142 67.6584C107.142 70.4106 104.911 72.6417 102.158 72.6417C99.4061 72.6417 97.175 70.4106 97.175 67.6584C97.175 64.9062 99.4061 62.675 102.158 62.675C104.911 62.675 107.142 64.9062 107.142 67.6584Z" stroke-width="4.98333" stroke-linecap="round" stroke-linejoin="round" stroke="#1377FC"/>
+</g>
+<defs>
+<filter id="filter0_d_6009_2584" x="0" y="-18.4" width="179.4" height="179.4" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="16.1"/>
+<feGaussianBlur stdDeviation="17.25"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0235294 0 0 0 0 0.184314 0 0 0 0 0.45098 0 0 0 0.35 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_6009_2584"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_6009_2584" result="shape"/>
+</filter>
+</defs>
+</svg>

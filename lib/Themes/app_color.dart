@@ -14,4 +14,5 @@ class AppColor {
   static const slate = Color(0XFF6B7A90);
   static const white = Color(0XFFFFFFFF);
   static const mintGreen = Color(0XFF12B886);
+  static const lightBlue = Color(0XFFE6F0FF);
 }
