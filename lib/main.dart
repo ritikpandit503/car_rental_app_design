@@ -11,6 +11,9 @@ import 'package:car_rental_app_design/Screens/driver_setup_screens/selfie_check.
 import 'package:car_rental_app_design/Screens/driver_setup_screens/setup_complete.dart';
 import 'package:car_rental_app_design/Screens/driver_setup_screens/verify_identity.dart';
 import 'package:car_rental_app_design/Screens/explore_and_search/home.dart';
+import 'package:car_rental_app_design/Screens/on_boarding_screen/on_boarding_1.dart';
+import 'package:car_rental_app_design/Screens/on_boarding_screen/on_boarding_2.dart';
+import 'package:car_rental_app_design/Screens/on_boarding_screen/on_boarding_3.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -26,9 +29,9 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       // home: const LoginScreen(),
       // home: const SignUpScreen(),
-      //home: const VerifyOtpScreen(),
-      // home:  const OnBoarding1(),
-      //  home: const ForgotPassword(),
+       //home: const VerifyOtpScreen(),
+    // home: const OnBoarding1(),
+      // home: const ForgotPassword(),
       //  home: const ResetPassword(),
       //home:  const AllowLocation(),
       // home: const SplashScreen(),
@@ -38,6 +41,8 @@ class MyApp extends StatelessWidget {
       //home: const ScanLicence(),
       //home: const SelfieCheck(),
       home: const Home(),
+      //home: const OnBoarding2(),
+     // home: const OnBoarding3(),
     );
   }
 }

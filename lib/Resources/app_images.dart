@@ -15,4 +15,7 @@ class AppImages {
  static const porschePanamera = r"assets/images/porsche-panamera.png";
  static const tesla = r"assets/images/tesla-model-3.png";
  static const teslaShowroom = r"assets/images/tesla-showroom.png";
+ static const onboardingTesla = r"assets/images/dashboard_tesla3.png";
+ static const onboardingM4 = r"assets/images/on_boarding_m4.png";
+ static const onboardingFord = r"assets/images/onboarding_ford.png";
 }

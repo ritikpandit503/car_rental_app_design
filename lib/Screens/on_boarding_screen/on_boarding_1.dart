@@ -3,6 +3,7 @@ import 'package:car_rental_app_design/Resources/app_images.dart';
 import 'package:car_rental_app_design/Themes/app_color.dart';
 import 'package:car_rental_app_design/Themes/app_font_weight.dart';
 import 'package:car_rental_app_design/Themes/app_spacing.dart';
+import 'package:car_rental_app_design/Widgets/app_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
@@ -12,72 +13,141 @@ class OnBoarding1 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Stack(
+      body: Column(
         children: [
-          Positioned.fill(
-              child: Container(
-                  height: 600,
-                  width: 402,
-                  child: Image.asset(AppImages.tesla,fit: BoxFit.cover,))),
-          Positioned.fill(child: Container(
-            decoration: BoxDecoration(
-              gradient: LinearGradient(colors: [
-                Colors.transparent,
-                Colors.white70,
-                //Colors.white,
-              ],
-              end: Alignment.bottomCenter)
-            ),
-          )),
-          Positioned(
-              left: 20,
-              bottom: 40,
-              right: 20,
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-            mainAxisSize: MainAxisSize.min,
+          Stack(
             children: [
-              Text("Thousands of cars,\none tap away",style: TextStyle(
-                fontSize: 30,
-                fontWeight: AppFontWeight.bold,
-                color: AppColor.midnightInk,
-              ),),
-              Spacing.h16,
-              Text("From city hatchbacks to weekend SUVs — browse\nverified cars from trusted hosts near you.",style: TextStyle(
-                fontSize: 15,
-                fontWeight: AppFontWeight.regular,
-              ),),
-              Positioned(
+              Container(
+                height: 630,
+                width: 412,
+                decoration: BoxDecoration(
+                  image: DecorationImage(
+                    image: AssetImage(AppImages.onboardingTesla),
+                    fit: BoxFit.cover,
+                  ),
+                ),
+                child: Container(
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      colors: [
+                        Colors.transparent,
+                        Colors.transparent,
+                        Colors.white,
+                      ],
+                    ),
+                  ),
+                ),
+              ),
 
-                  child: Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: [
-                  Text("Step 1 of 3",style: TextStyle(
-                    fontWeight: AppFontWeight.medium,
-                    fontSize: 14,
-                    color: AppColor.slate,
-                  ),),
-                  ElevatedButton(
-                      style: ElevatedButton.styleFrom(
-                        foregroundColor: AppColor.white,
-                        backgroundColor: AppColor.deepBlue,
-                        minimumSize: Size(115, 60)
-                      ),
-                      onPressed: () {
-                    
-                  }, child: Row(
-                    children: [
-                      Text("Next",style: TextStyle(
-                        fontSize: 16,fontWeight: AppFontWeight.semiBold,
-                      ),),
-                      Spacing.w8,
-                      SvgPicture.asset(AppIcons.chevronRight,color: AppColor.white,)
-                    ],
-                  ))
-                ],
-              ))
+              // Skip Button
+              Positioned(
+                top: 60,
+                right: 24,
+                child: ElevatedButton(
+                  style: ElevatedButton.styleFrom(
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(999),
+                    ),
+                    backgroundColor: AppColor.midnightInk.withOpacity(0.45),
+                    foregroundColor: AppColor.white,
+                  ),
+                  onPressed: () {},
+                  child: Text(
+                    "Skip",
+                    style: TextStyle(
+                      fontSize: 13,
+                      fontWeight: AppFontWeight.semiBold,
+                    ),
+                  ),
+                ),
+              ),
             ],
-          ))
+          ),
+
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 24),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                // Dots
+                Row(
+                  children: [
+                    Container(
+                      width: 24,
+                      height: 8,
+                      decoration: BoxDecoration(
+                        color: AppColor.driveBlue,
+                        borderRadius: BorderRadius.circular(4),
+                      ),
+                    ),
+                    Spacing.w6,
+                    Container(
+                      width: 8,
+                      height: 8,
+                      decoration: BoxDecoration(
+                        color: AppColor.midnightInk.withOpacity(0.15),
+                        borderRadius: BorderRadius.circular(4),
+                      ),
+                    ),
+                    Spacing.w6,
+                    Container(
+                      width: 8,
+                      height: 8,
+                      decoration: BoxDecoration(
+                        color: AppColor.midnightInk.withOpacity(0.15),
+                        borderRadius: BorderRadius.circular(4),
+                      ),
+                    ),
+                  ],
+                ),
+
+                Spacing.h16,
+
+                Text(
+                  "Thousands of cars,\none tap away",
+                  style: TextStyle(fontSize: 30, fontWeight: FontWeight.bold),
+                ),
+                Spacing.h16,
+                Text(
+                  "From city hatchbacks to weekend SUVs — browse \nverified cars from trusted hosts near you.",
+                  style: TextStyle(
+                    color: AppColor.slate,
+                    fontSize: 15,
+                    fontWeight: AppFontWeight.regular,
+                  ),
+                ),
+                Spacing.h30,
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    Text("Step 1 of 3",style: TextStyle(
+                      fontSize: 14,
+                      fontWeight: AppFontWeight.medium,
+                      color: AppColor.slate,
+                    ),),
+                    ElevatedButton(
+                        style: ElevatedButton.styleFrom(
+                          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
+                          foregroundColor: AppColor.white,
+                          backgroundColor: AppColor.driveBlue,
+                          minimumSize: Size(115, 60)
+                        ),
+                        onPressed: () {
+                      
+                    }, child: Row(
+                      children: [
+                        Text("Next"),
+                        Spacing.w8,
+                        SvgPicture.asset(AppIcons.chevronRight,color: AppColor.white,)
+                      ],
+                    ))
+                  ],
+                )
+              ],
+            ),
+          ),
         ],
       ),
     );
