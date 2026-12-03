@@ -10,7 +10,10 @@ import 'package:car_rental_app_design/Screens/driver_setup_screens/scan_licence.
 import 'package:car_rental_app_design/Screens/driver_setup_screens/selfie_check.dart';
 import 'package:car_rental_app_design/Screens/driver_setup_screens/setup_complete.dart';
 import 'package:car_rental_app_design/Screens/driver_setup_screens/verify_identity.dart';
+import 'package:car_rental_app_design/Screens/explore_and_search/filters_sheet.dart';
 import 'package:car_rental_app_design/Screens/explore_and_search/home.dart';
+import 'package:car_rental_app_design/Screens/explore_and_search/search.dart';
+import 'package:car_rental_app_design/Screens/explore_and_search/search_results.dart';
 import 'package:car_rental_app_design/Screens/on_boarding_screen/on_boarding_1.dart';
 import 'package:car_rental_app_design/Screens/on_boarding_screen/on_boarding_2.dart';
 import 'package:car_rental_app_design/Screens/on_boarding_screen/on_boarding_3.dart';
@@ -40,7 +43,10 @@ class MyApp extends StatelessWidget {
       // home: const SetupComplete(),
       //home: const ScanLicence(),
       //home: const SelfieCheck(),
-      home: const Home(),
+    //  home: const Home(),
+     // home: const Search(),
+    // home: const SearchResults(),
+      home: const FiltersSheet(),
       //home: const OnBoarding2(),
      // home: const OnBoarding3(),
     );
