@@ -3,7 +3,7 @@ import 'package:car_rental_app_design/Themes/app_color.dart';
 import 'package:car_rental_app_design/Themes/app_font_weight.dart';
 import 'package:car_rental_app_design/Themes/app_padding.dart';
 import 'package:car_rental_app_design/Themes/app_spacing.dart';
-import 'package:car_rental_app_design/Widgets/app_back_button.dart';
+import 'package:car_rental_app_design/Widgets/app_icon_button.dart';
 import 'package:car_rental_app_design/Widgets/app_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -187,6 +187,7 @@ class _ForgotPasswordState extends State<ForgotPassword> {
   }
 
   Widget _backButton() {
-    return Row(children: [AppBackButton()]);
+    return Row(children: [AppIconButton(icon: SvgPicture.asset(AppIcons.arrowLeft),
+        bgColor: AppColor.white)]);
   }
 }

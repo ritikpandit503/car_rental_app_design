@@ -2,8 +2,10 @@ import 'package:car_rental_app_design/Resources/app_icons.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
-class AppBackButton extends StatelessWidget {
-  const AppBackButton({super.key});
+class AppIconButton extends StatelessWidget {
+   final Widget icon;
+   final Color bgColor;
+  const AppIconButton({super.key,required this.icon,required this.bgColor});
 
   @override
   Widget build(BuildContext context) {
@@ -11,7 +13,7 @@ class AppBackButton extends StatelessWidget {
       width: 44,
       height: 44,
        decoration: BoxDecoration(
-         color: Colors.white,
+         color: bgColor,
          shape: BoxShape.circle,
          boxShadow: [
            BoxShadow(color:Colors.black12,
@@ -23,7 +25,7 @@ class AppBackButton extends StatelessWidget {
       child: IconButton(
           onPressed: () {
 
-          }, icon: SvgPicture.asset(AppIcons.arrowLeft)),
+          }, icon: icon),
     );
   }
 }

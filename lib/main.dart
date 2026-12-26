@@ -11,6 +11,7 @@ import 'package:car_rental_app_design/Screens/driver_setup_screens/scan_licence.
 import 'package:car_rental_app_design/Screens/driver_setup_screens/selfie_check.dart';
 import 'package:car_rental_app_design/Screens/driver_setup_screens/setup_complete.dart';
 import 'package:car_rental_app_design/Screens/driver_setup_screens/verify_identity.dart';
+import 'package:car_rental_app_design/Screens/explore_and_search/car_gallery.dart';
 import 'package:car_rental_app_design/Screens/explore_and_search/category_sports.dart';
 import 'package:car_rental_app_design/Screens/explore_and_search/filters_sheet.dart';
 import 'package:car_rental_app_design/Screens/explore_and_search/home.dart';
@@ -54,7 +55,8 @@ class MyApp extends StatelessWidget {
      // home: const OnBoarding3(),
     //  home: const CategorySports(),
      // home: const Offers(),
-      home: const CarDetails(),
+     // home: const CarDetails(),
+      home: const CarGallery(),
     );
   }
 }

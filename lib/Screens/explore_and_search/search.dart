@@ -5,7 +5,7 @@ import 'package:car_rental_app_design/Themes/app_color.dart';
 import 'package:car_rental_app_design/Themes/app_font_weight.dart';
 import 'package:car_rental_app_design/Themes/app_padding.dart';
 import 'package:car_rental_app_design/Themes/app_spacing.dart';
-import 'package:car_rental_app_design/Widgets/app_back_button.dart';
+import 'package:car_rental_app_design/Widgets/app_icon_button.dart';
 import 'package:car_rental_app_design/Widgets/list_tile_container.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -275,7 +275,7 @@ class _SearchState extends State<Search> {
   Widget _heading() {
     return Row(
       children: [
-        AppBackButton(),
+        AppIconButton(icon: SvgPicture.asset(AppIcons.arrowLeft), bgColor: AppColor.white),
         Spacing.w95,
         Text(
           "Find a car",

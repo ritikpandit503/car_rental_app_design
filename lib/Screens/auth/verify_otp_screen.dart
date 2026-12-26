@@ -2,7 +2,7 @@ import 'package:car_rental_app_design/Resources/app_icons.dart';
 import 'package:car_rental_app_design/Themes/app_color.dart';
 import 'package:car_rental_app_design/Themes/app_font_weight.dart';
 import 'package:car_rental_app_design/Themes/app_padding.dart';
-import 'package:car_rental_app_design/Widgets/app_back_button.dart';
+import 'package:car_rental_app_design/Widgets/app_icon_button.dart';
 import 'package:car_rental_app_design/Widgets/app_button.dart';
 import 'package:car_rental_app_design/Themes/app_spacing.dart';
 import 'package:car_rental_app_design/Widgets/app_text_button.dart';
@@ -28,7 +28,8 @@ class _VerifyOtpScreenState extends State<VerifyOtpScreen> {
               children: [
                 Row(
                   children: [
-                    AppBackButton(),
+                    AppIconButton(icon: SvgPicture.asset(AppIcons.arrowLeft),
+                        bgColor: AppColor.white),
 
                     SizedBox(width: 100),
                     Text(

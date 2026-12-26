@@ -5,7 +5,7 @@ import 'package:car_rental_app_design/Themes/app_color.dart';
 import 'package:car_rental_app_design/Themes/app_font_weight.dart';
 import 'package:car_rental_app_design/Themes/app_padding.dart';
 import 'package:car_rental_app_design/Themes/app_spacing.dart';
-import 'package:car_rental_app_design/Widgets/app_back_button.dart';
+import 'package:car_rental_app_design/Widgets/app_icon_button.dart';
 import 'package:car_rental_app_design/Widgets/app_small_button.dart';
 import 'package:car_rental_app_design/Widgets/custom_app_bar.dart';
 import 'package:flutter/material.dart';
@@ -86,7 +86,7 @@ class _CategorySportsState extends State<CategorySports> {
             children: [
               Row(
                 children: [
-                  AppBackButton(),
+                  AppIconButton(icon: SvgPicture.asset(AppIcons.arrowLeft), bgColor: AppColor.white),
                   Spacing.w95,
                   Text(
                     "Sports cars",
@@ -97,24 +97,7 @@ class _CategorySportsState extends State<CategorySports> {
                     ),
                   ),
                   Spacing.w95,
-                  Container(
-                    width: 44,
-                    height: 44,
-                    decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(22),
-                      color: AppColor.white,
-                      boxShadow: [
-                        BoxShadow(
-                          color: AppColor.midnightInk.withOpacity(0.07),
-                          offset: Offset(0, 4),
-                          blurRadius: 20,
-                        ),
-                      ],
-                    ),
-                    child: Center(
-                      child: SvgPicture.asset(AppIcons.heart, width: 20),
-                    ),
-                  ),
+                   AppIconButton(icon: SvgPicture.asset(AppIcons.heart), bgColor:AppColor.white)
                 ],
               ),
               Spacing.h16,

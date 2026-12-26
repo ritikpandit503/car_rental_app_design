@@ -2,7 +2,7 @@ import 'package:car_rental_app_design/Resources/app_icons.dart';
 import 'package:car_rental_app_design/Themes/app_color.dart';
 import 'package:car_rental_app_design/Themes/app_font_weight.dart';
 import 'package:car_rental_app_design/Themes/app_padding.dart';
-import 'package:car_rental_app_design/Widgets/app_back_button.dart';
+import 'package:car_rental_app_design/Widgets/app_icon_button.dart';
 import 'package:car_rental_app_design/Widgets/app_button.dart';
 import 'package:car_rental_app_design/Widgets/app_text_button.dart';
 import 'package:car_rental_app_design/Widgets/app_text_field.dart';
@@ -35,7 +35,8 @@ class _SignUpScreenState extends State<SignUpScreen> {
             child: Column(
               //mainAxisAlignment: MainAxisAlignment.start,
               children: [
-                Row(children: [AppBackButton()]),
+                Row(children: [AppIconButton(icon:SvgPicture.asset(AppIcons.arrowLeft),
+                    bgColor: AppColor.white)]),
                 Spacing.h10,
                 Align(
                   alignment: Alignment.topLeft,

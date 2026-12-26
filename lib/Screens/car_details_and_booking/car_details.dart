@@ -4,7 +4,7 @@ import 'package:car_rental_app_design/Themes/app_color.dart';
 import 'package:car_rental_app_design/Themes/app_font_weight.dart';
 import 'package:car_rental_app_design/Themes/app_padding.dart';
 import 'package:car_rental_app_design/Themes/app_spacing.dart';
-import 'package:car_rental_app_design/Widgets/app_back_button.dart';
+import 'package:car_rental_app_design/Widgets/app_icon_button.dart';
 import 'package:car_rental_app_design/Widgets/list_tile_container.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -38,7 +38,8 @@ class CarDetails extends StatelessWidget {
                 child: Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    AppBackButton(),
+                    AppIconButton(icon: SvgPicture.asset(AppIcons.arrowLeft),
+                        bgColor: AppColor.white),
                     Row(
                       children: [
                         Container(
@@ -244,7 +245,8 @@ class CarDetails extends StatelessWidget {
                                 child: Padding(
                                   padding: const EdgeInsets.all(10.0),
                                   child: Column(
-                                    crossAxisAlignment: CrossAxisAlignment.start,
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
                                     children: [
                                       Container(
                                         width: 34,
@@ -300,7 +302,8 @@ class CarDetails extends StatelessWidget {
                                 child: Padding(
                                   padding: const EdgeInsets.all(10.0),
                                   child: Column(
-                                    crossAxisAlignment: CrossAxisAlignment.start,
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
                                     children: [
                                       Container(
                                         width: 34,
@@ -356,7 +359,8 @@ class CarDetails extends StatelessWidget {
                                 child: Padding(
                                   padding: const EdgeInsets.all(10.0),
                                   child: Column(
-                                    crossAxisAlignment: CrossAxisAlignment.start,
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
                                     children: [
                                       Container(
                                         width: 34,
@@ -412,7 +416,8 @@ class CarDetails extends StatelessWidget {
                                 child: Padding(
                                   padding: const EdgeInsets.all(10.0),
                                   child: Column(
-                                    crossAxisAlignment: CrossAxisAlignment.start,
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
                                     children: [
                                       Container(
                                         width: 34,
@@ -460,16 +465,22 @@ class CarDetails extends StatelessWidget {
                           Row(
                             mainAxisAlignment: MainAxisAlignment.spaceBetween,
                             children: [
-                              Text("Features",style: TextStyle(
-                                fontWeight: AppFontWeight.bold,
-                                fontSize: 18,
-                                color: AppColor.midnightInk,
-                              ),),
-                              Text("See all",style: TextStyle(
-                                fontSize: 13,
-                                fontWeight: AppFontWeight.semiBold,
-                                color: AppColor.driveBlue,
-                              ),)
+                              Text(
+                                "Features",
+                                style: TextStyle(
+                                  fontWeight: AppFontWeight.bold,
+                                  fontSize: 18,
+                                  color: AppColor.midnightInk,
+                                ),
+                              ),
+                              Text(
+                                "See all",
+                                style: TextStyle(
+                                  fontSize: 13,
+                                  fontWeight: AppFontWeight.semiBold,
+                                  color: AppColor.driveBlue,
+                                ),
+                              ),
                             ],
                           ),
                           Spacing.h16,
@@ -480,21 +491,32 @@ class CarDetails extends StatelessWidget {
                                   Container(
                                     width: 117,
                                     height: 37,
-                                    decoration: BoxDecoration(borderRadius: BorderRadius.circular(999),color: AppColor.white,border: Border.all(
-                                      color: AppColor.iceSoft,
-                                      width: 1,
-                                    )),
+                                    decoration: BoxDecoration(
+                                      borderRadius: BorderRadius.circular(999),
+                                      color: AppColor.white,
+                                      border: Border.all(
+                                        color: AppColor.iceSoft,
+                                        width: 1,
+                                      ),
+                                    ),
                                     child: Padding(
                                       padding: const EdgeInsets.all(8.0),
                                       child: Row(
                                         children: [
-                                          SvgPicture.asset(AppIcons.bluetooth,width: 15,),
+                                          SvgPicture.asset(
+                                            AppIcons.bluetooth,
+                                            width: 15,
+                                          ),
                                           Spacing.w8,
-                                          Text("Bluetooth",style: TextStyle(
-                                            fontSize: 13,
-                                            fontWeight: AppFontWeight.semiBold,
-                                            color: AppColor.midnightInk,
-                                          ),)
+                                          Text(
+                                            "Bluetooth",
+                                            style: TextStyle(
+                                              fontSize: 13,
+                                              fontWeight:
+                                                  AppFontWeight.semiBold,
+                                              color: AppColor.midnightInk,
+                                            ),
+                                          ),
                                         ],
                                       ),
                                     ),
@@ -503,21 +525,32 @@ class CarDetails extends StatelessWidget {
                                   Container(
                                     width: 104,
                                     height: 37,
-                                    decoration: BoxDecoration(borderRadius: BorderRadius.circular(999),color: AppColor.white,border: Border.all(
-                                      color: AppColor.iceSoft,
-                                      width: 1,
-                                    )),
+                                    decoration: BoxDecoration(
+                                      borderRadius: BorderRadius.circular(999),
+                                      color: AppColor.white,
+                                      border: Border.all(
+                                        color: AppColor.iceSoft,
+                                        width: 1,
+                                      ),
+                                    ),
                                     child: Padding(
                                       padding: const EdgeInsets.all(8.0),
                                       child: Row(
                                         children: [
-                                          SvgPicture.asset(AppIcons.phone,width: 15,),
+                                          SvgPicture.asset(
+                                            AppIcons.phone,
+                                            width: 15,
+                                          ),
                                           Spacing.w8,
-                                          Text("CarPlay",style: TextStyle(
-                                            fontSize: 13,
-                                            fontWeight: AppFontWeight.semiBold,
-                                            color: AppColor.midnightInk,
-                                          ),)
+                                          Text(
+                                            "CarPlay",
+                                            style: TextStyle(
+                                              fontSize: 13,
+                                              fontWeight:
+                                                  AppFontWeight.semiBold,
+                                              color: AppColor.midnightInk,
+                                            ),
+                                          ),
                                         ],
                                       ),
                                     ),
@@ -526,31 +559,41 @@ class CarDetails extends StatelessWidget {
                                   Container(
                                     width: 104,
                                     height: 37,
-                                    decoration: BoxDecoration(borderRadius: BorderRadius.circular(999),color: AppColor.white,border: Border.all(
-                                      color: AppColor.iceSoft,
-                                      width: 1,
-                                    )),
+                                    decoration: BoxDecoration(
+                                      borderRadius: BorderRadius.circular(999),
+                                      color: AppColor.white,
+                                      border: Border.all(
+                                        color: AppColor.iceSoft,
+                                        width: 1,
+                                      ),
+                                    ),
                                     child: Padding(
                                       padding: const EdgeInsets.all(8.0),
                                       child: Row(
                                         children: [
-                                          SvgPicture.asset(AppIcons.snow,width: 15,),
+                                          SvgPicture.asset(
+                                            AppIcons.snow,
+                                            width: 15,
+                                          ),
                                           Spacing.w8,
-                                          Text("Climate",style: TextStyle(
-                                            fontSize: 13,
-                                            fontWeight: AppFontWeight.semiBold,
-                                            color: AppColor.midnightInk,
-                                          ),)
+                                          Text(
+                                            "Climate",
+                                            style: TextStyle(
+                                              fontSize: 13,
+                                              fontWeight:
+                                                  AppFontWeight.semiBold,
+                                              color: AppColor.midnightInk,
+                                            ),
+                                          ),
                                         ],
                                       ),
                                     ),
                                   ),
                                   Spacing.w10,
-
                                 ],
-                              )
+                              ),
                             ],
-                          )
+                          ),
                         ],
                       ),
                     ),
