@@ -5,13 +5,16 @@ import 'package:car_rental_app_design/Screens/auth/reset_password.dart';
 import 'package:car_rental_app_design/Screens/auth/sign_up_screen.dart';
 import 'package:car_rental_app_design/Screens/auth/splash_screen.dart';
 import 'package:car_rental_app_design/Screens/auth/verify_otp_screen.dart';
+import 'package:car_rental_app_design/Screens/car_details_and_booking/car_details.dart';
 import 'package:car_rental_app_design/Screens/driver_setup_screens/add_payment.dart';
 import 'package:car_rental_app_design/Screens/driver_setup_screens/scan_licence.dart';
 import 'package:car_rental_app_design/Screens/driver_setup_screens/selfie_check.dart';
 import 'package:car_rental_app_design/Screens/driver_setup_screens/setup_complete.dart';
 import 'package:car_rental_app_design/Screens/driver_setup_screens/verify_identity.dart';
+import 'package:car_rental_app_design/Screens/explore_and_search/category_sports.dart';
 import 'package:car_rental_app_design/Screens/explore_and_search/filters_sheet.dart';
 import 'package:car_rental_app_design/Screens/explore_and_search/home.dart';
+import 'package:car_rental_app_design/Screens/explore_and_search/offers.dart';
 import 'package:car_rental_app_design/Screens/explore_and_search/search.dart';
 import 'package:car_rental_app_design/Screens/explore_and_search/search_results.dart';
 import 'package:car_rental_app_design/Screens/on_boarding_screen/on_boarding_1.dart';
@@ -46,9 +49,12 @@ class MyApp extends StatelessWidget {
     //  home: const Home(),
      // home: const Search(),
     // home: const SearchResults(),
-      home: const FiltersSheet(),
+     // home: const FiltersSheet(),
       //home: const OnBoarding2(),
      // home: const OnBoarding3(),
+    //  home: const CategorySports(),
+     // home: const Offers(),
+      home: const CarDetails(),
     );
   }
 }

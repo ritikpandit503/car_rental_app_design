@@ -54,6 +54,7 @@ class SetupComplete extends StatelessWidget {
           ListTileContainer(
             bgColor: AppColor.white,
             icon: AppIcons.id,
+            textColor: AppColor.midnightInk,
             iconColor: AppColor.deepBlue,
             title: "Licence verified",
             trailing: SvgPicture.asset(
@@ -65,6 +66,7 @@ class SetupComplete extends StatelessWidget {
           ListTileContainer(
             bgColor: AppColor.white,
             icon: AppIcons.camera,
+            textColor: AppColor.midnightInk,
             iconColor: AppColor.driveBlue,
             title: "Identity confirmed",
             trailing: SvgPicture.asset(
@@ -76,6 +78,7 @@ class SetupComplete extends StatelessWidget {
           ListTileContainer(
             bgColor: AppColor.white,
             icon: AppIcons.card,
+            textColor: AppColor.midnightInk,
             iconColor: AppColor.driveBlue,
             title: "Visa •• 4417 added",
             trailing: SvgPicture.asset(

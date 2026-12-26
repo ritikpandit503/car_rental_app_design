@@ -143,6 +143,7 @@ class VerifyIdentity extends StatelessWidget {
         children: [
           ListTileContainer(bgColor: AppColor.mintGreen.withOpacity(0.12),
               icon: AppIcons.id,
+              textColor: AppColor.midnightInk,
               iconColor: AppColor.mintGreen,
               title: "Driving licence",subTitle: "Verified · UK full licence",
       trailing: ElevatedButton(
@@ -168,6 +169,7 @@ class VerifyIdentity extends StatelessWidget {
               icon: AppIcons.camera,
               iconColor: AppColor.driveBlue,
               title: "Selfie check",
+               textColor: AppColor.midnightInk,
                subTitle: "Match your face to your licence",
               trailing: ElevatedButton(
                 style: ElevatedButton.styleFrom(
@@ -190,6 +192,7 @@ class VerifyIdentity extends StatelessWidget {
           ),
           ListTileContainer(bgColor: AppColor.white,
               icon: AppIcons.card,
+              textColor: AppColor.midnightInk,
               iconColor: AppColor.driveBlue, title:"Payment method",
           subTitle: "Add a card for deposits",
            trailing: SvgPicture.asset(AppIcons.chevronRight,width: 18,color: AppColor.slate,),

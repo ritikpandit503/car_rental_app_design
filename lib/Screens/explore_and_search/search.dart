@@ -336,6 +336,7 @@ class _SearchState extends State<Search> {
             iconColor: AppColor.slate,
             title: "Manchester Airport",
             subTitle: "5–8 Oct · 3 days",
+            textColor: AppColor.midnightInk,
             trailing: SvgPicture.asset(AppIcons.chevronRight),
           ),
 
@@ -345,6 +346,7 @@ class _SearchState extends State<Search> {
             iconColor: AppColor.slate,
             title: "Liverpool Lime Street",
             subTitle: "19 Sep · 1 day",
+            textColor: AppColor.midnightInk,
             trailing: SvgPicture.asset(AppIcons.chevronRight),
           ),
 
@@ -354,6 +356,7 @@ class _SearchState extends State<Search> {
             iconColor: AppColor.slate,
             title: "Leeds City Centre",
             subTitle: "2–4 Sep · 2 days",
+            textColor: AppColor.midnightInk,
             trailing: SvgPicture.asset(AppIcons.chevronRight),
           ),
         ],

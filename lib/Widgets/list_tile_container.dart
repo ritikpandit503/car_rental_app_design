@@ -6,6 +6,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 class ListTileContainer extends StatelessWidget {
   final Color bgColor;
   final String icon;
+  final Color textColor;
   final Color iconColor;
   final String title;
   final String? subTitle;
@@ -19,6 +20,7 @@ class ListTileContainer extends StatelessWidget {
     required this.title,
     this.subTitle,
     this.trailing,
+    required this.textColor,
   });
 
   @override
@@ -43,7 +45,7 @@ class ListTileContainer extends StatelessWidget {
             style: TextStyle(
               fontSize: 15,
               fontWeight: AppFontWeight.semiBold,
-              color: AppColor.midnightInk,
+              color: textColor,
             ),
           ),
           subtitle: subTitle != null
