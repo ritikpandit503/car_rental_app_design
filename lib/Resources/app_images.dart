@@ -19,4 +19,5 @@ class AppImages {
  static const onboardingM4 = "assets/images/on_boarding_m4.png";
  static const onboardingFord = "assets/images/onboarding_ford.png";
  static const twoDots = "assets/images/2_dots.png";
+ static const mapPreview = "assets/images/map-preview.png";
 }

@@ -20,4 +20,5 @@ class Spacing {
     static const w10 = SizedBox(width: 10);
     static const w95 = SizedBox(width: 95);
     static const w50 = SizedBox(width: 50);
+    static const w20 = SizedBox(width: 20);
 }

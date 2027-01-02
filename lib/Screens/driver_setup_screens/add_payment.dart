@@ -288,7 +288,10 @@ class _AddPaymentState extends State<AddPayment> {
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
-        AppIconButton(icon: SvgPicture.asset(AppIcons.arrowLeft), bgColor: AppColor.white),
+        AppIconButton(
+          icon: SvgPicture.asset(AppIcons.arrowLeft),
+          bgColor: AppColor.white,
+        ),
         Text(
           "Add payment",
           style: TextStyle(
